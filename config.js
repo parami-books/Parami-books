@@ -78,24 +78,23 @@ const CONFIG = {
     }
     },
     {
-    id: "beneath-the-snow",
-    prefix: "beneath_the_snow",
-    samplePages: 3,
-    comingSoon: true,
+    id: "cozy-vikings",
+    prefix: "cozy_vikings",
+    samplePages: 4,
     languages: {
     es: {
-    title: "Bajo la Nieve",
-    subtitle: "Libro para colorear · Animales acogedores en invierno",
-    description: "Sumérgete en la quietud del invierno con adorables animales del bosque que se refugian bajo la nieve. Ardillas, tejones, búhos y más comparten momentos de calidez y calma en sus acogedores hogares. Ilustraciones con trazos limpios y relajantes para disfrutar coloreando en los días más fríos del año.",
-    coverImage: "beneath_the_snow_cover_es.jpg",
-    asin: ""
+    title: "Cozy Vikings",
+    subtitle: "Libro para colorear · 50 ilustraciones adorables",
+    description: "¡Grandes aventuras con pequeños vikingos! Zarpa hacia un acogedor mundo invernal lleno de alegres vikingos, simpáticos animales y tiernas escenas cotidianas: relajándose en termas calientes, deslizándose en trineos-escudo, horneando pan y explorando cuevas mágicas de cristal. Con trazos gruesos y limpios (estilo Bold & Easy), ideales para relajarse y disfrutar coloreando.",
+    coverImage: "cozy_vikings_cover_es.jpg",
+    asin: "B0HP74DYP1"
     },
     en: {
-    title: "Beneath the Snow",
-    subtitle: "A Cozy Winter Coloring Book",
-    description: "Dive into the stillness of winter with adorable woodland animals sheltering beneath the snow. Squirrels, badgers, owls and more share warm and cozy moments in their snug little homes. Clean, relaxing line art designed to help you unwind on the coldest days of the year.",
-    coverImage: "beneath_the_snow_cover_en.jpg",
-    asin: ""
+    title: "Cozy Vikings",
+    subtitle: "Bold & Easy Coloring Book · 50 Illustrations",
+    description: "Big adventures, cozy little Vikings! Set sail for a snowy storybook world of cheerful Vikings, curious creatures, and everyday adventures: soaking in steaming hot springs, sledding on shields down snowy hills, baking fresh bread, and discovering magical crystal caves. Designed with bold, clean outlines for pure stress relief.",
+    coverImage: "cozy_vikings_cover_en.jpg",
+    asin: "B0HP74DYP1"
     }
     }
     },
@@ -117,6 +116,28 @@ const CONFIG = {
     description: "Bundle up for an adorable Arctic adventure under the northern lights! Meet cheerful polar bears, baby penguins, arctic foxes, snowy owls, and reindeer enjoying cozy winter moments: ice skating across frozen lakes, sipping hot cocoa by an igloo, sledding through the snow, and stargazing through a telescope. Featuring bold, clean outlines designed for pure relaxation.",
     coverImage: "cozy_polar_cover_en.jpg",
     asin: "B0HQ1T5RPJ"
+    }
+    }
+    },
+    {
+    id: "beneath-the-snow",
+    prefix: "beneath_the_snow",
+    samplePages: 3,
+    comingSoon: true,
+    languages: {
+    es: {
+    title: "Bajo la Nieve",
+    subtitle: "Libro para colorear · Animales acogedores en invierno",
+    description: "Sumérgete en la quietud del invierno con adorables animales del bosque que se refugian bajo la nieve. Ardillas, tejones, búhos y más comparten momentos de calidez y calma en sus acogedores hogares. Ilustraciones con trazos limpios y relajantes para disfrutar coloreando en los días más fríos del año.",
+    coverImage: "beneath_the_snow_cover_es.jpg",
+    asin: ""
+    },
+    en: {
+    title: "Beneath the Snow",
+    subtitle: "A Cozy Winter Coloring Book",
+    description: "Dive into the stillness of winter with adorable woodland animals sheltering beneath the snow. Squirrels, badgers, owls and more share warm and cozy moments in their snug little homes. Clean, relaxing line art designed to help you unwind on the coldest days of the year.",
+    coverImage: "beneath_the_snow_cover_en.jpg",
+    asin: ""
     }
     }
     },
@@ -200,27 +221,6 @@ const CONFIG = {
     description: "Step into a magical autumn village full of cute gnomes, playful elves, pumpkins, and cozy fall adventures! Designed with bold, clean outlines perfect for stress-free coloring with markers.",
     coverImage: "gnomes_cover_en.jpg",
     asin: "B0HLWYGTFR"
-    }
-    }
-    },
-    {
-    id: "cozy-vikings",
-    prefix: "cozy_vikings",
-    samplePages: 4,
-    languages: {
-    es: {
-    title: "Cozy Vikings",
-    subtitle: "Libro para colorear · 50 ilustraciones adorables",
-    description: "¡Grandes aventuras con pequeños vikingos! Zarpa hacia un acogedor mundo invernal lleno de alegres vikingos, simpáticos animales y tiernas escenas cotidianas: relajándose en termas calientes, deslizándose en trineos-escudo, horneando pan y explorando cuevas mágicas de cristal. Con trazos gruesos y limpios (estilo Bold & Easy), ideales para relajarse y disfrutar coloreando.",
-    coverImage: "cozy_vikings_cover_es.jpg",
-    asin: "B0HP74DYP1"
-    },
-    en: {
-    title: "Cozy Vikings",
-    subtitle: "Bold & Easy Coloring Book · 50 Illustrations",
-    description: "Big adventures, cozy little Vikings! Set sail for a snowy storybook world of cheerful Vikings, curious creatures, and everyday adventures: soaking in steaming hot springs, sledding on shields down snowy hills, baking fresh bread, and discovering magical crystal caves. Designed with bold, clean outlines for pure stress relief.",
-    coverImage: "cozy_vikings_cover_en.jpg",
-    asin: "B0HP74DYP1"
     }
     }
     },
