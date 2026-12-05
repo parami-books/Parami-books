@@ -15,6 +15,20 @@ const CONFIG = {
 
   books: [
     {
+    id: "de-navidad-a-reyes",
+    prefix: "de_navidad_a_reyes",
+    samplePages: 4,
+    languages: {
+    es: {
+    title: "De Navidad a Reyes: El regalo sin nombre",
+    subtitle: "Un cuento para leer y colorear · Papá Noel y los Reyes Magos",
+    description: "Acompaña a una niña en una mágica aventura navideña donde conocerá a Papá Noel, a los Reyes Magos y a sus fieles amigos. Un cuento lleno de ilusión, amistad y trabajo en equipo, con 50 preciosas ilustraciones para colorear (estilo Bold and Easy) y frases sencillas que guían la historia.",
+    coverImage: "de_navidad_a_reyes_cover_es.jpg",
+    asin: "B0HT536W8P"
+    }
+    }
+    },
+    {
     id: "cozy-coffee",
     prefix: "cozy_coffee",
     samplePages: 4,
