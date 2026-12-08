@@ -15,6 +15,20 @@ const CONFIG = {
 
   books: [
     {
+    id: "donde-viven-las-hadas",
+    prefix: "donde_viven_las_hadas",
+    samplePages: 4,
+    languages: {
+    es: {
+    title: "Donde viven las hadas",
+    subtitle: "Libro para colorear · 50 láminas mágicas",
+    description: "Un pueblo diminuto, un mundo por colorear. Entre raíces y flores se esconde un pueblo de hadas: descubre sus casitas de setas, sus talleres y sus pequeñas aventuras en 50 láminas mágicas de trazos gruesos y limpios (estilo Bold and Easy) pensadas para relajarte y dar vida al bosque con tus colores.",
+    coverImage: "donde_viven_las_hadas_cover_es.jpg",
+    asin: "B0HTZWYFNW"
+    }
+    }
+    },
+    {
     id: "de-navidad-a-reyes",
     prefix: "de_navidad_a_reyes",
     samplePages: 4,
