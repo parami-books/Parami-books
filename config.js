@@ -15,6 +15,20 @@ const CONFIG = {
 
   books: [
     {
+    id: "sirenas",
+    prefix: "sirenas",
+    samplePages: 4,
+    languages: {
+    es: {
+    title: "El reino submarino de las sirenas",
+    subtitle: "Libro para colorear · 50 láminas mágicas",
+    description: "Un reino bajo las olas. En el fondo del mar, las sirenas cultivan jardines de coral, exploran barcos hundidos y bailan en palacio. ¡Dale vida a su mundo con tus colores en 50 láminas mágicas de trazos gruesos y limpios (estilo Bold and Easy)!",
+    coverImage: "sirenas_cover_es.jpg",
+    asin: "B0HVW256RK"
+    }
+    }
+    },
+    {
     id: "donde-viven-las-hadas",
     prefix: "donde_viven_las_hadas",
     samplePages: 4,
