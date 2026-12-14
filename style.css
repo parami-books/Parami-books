@@ -379,6 +379,9 @@ body {
   align-items: center;
   transition: all var(--transition-speed) ease;
   backdrop-filter: blur(10px);
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border: 2px solid rgba(253, 224, 71, 0.65);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
 }
 
 .book-card:hover {
@@ -826,6 +829,66 @@ body {
 .book-card-cozy-coffee .book-cover-container {
   background: radial-gradient(circle, #451a03 0%, #0a0604 100%);
   border: 2px solid rgba(45, 212, 191, 0.4);
+}
+
+/* 24. De Navidad a Reyes: Noche Estrellada / Azul Rey, Rojo Navideño y Oro */
+.book-card-de-navidad-a-reyes {
+  background: linear-gradient(135deg, #0c1b4d 0%, #991b1b 52%, #b45309 100%);
+  border: 2px solid #fde047;
+  box-shadow: 
+    0 10px 24px rgba(153, 27, 27, 0.55), 
+    inset 0 0 15px rgba(253, 224, 71, 0.25), 
+    0 0 20px rgba(250, 204, 21, 0.4);
+}
+.book-card-de-navidad-a-reyes:hover {
+  box-shadow: 
+    0 14px 28px rgba(185, 28, 28, 0.75), 
+    inset 0 0 18px rgba(253, 224, 71, 0.35), 
+    0 0 26px rgba(250, 204, 21, 0.65);
+}
+.book-card-de-navidad-a-reyes .book-cover-container {
+  background: radial-gradient(circle, #1e3a8a 0%, #091534 100%);
+  border: 2px solid rgba(253, 224, 71, 0.45);
+}
+
+/* 25. Donde viven las hadas: Bosque Encantado Nocturno / Violeta Mágico, Esmeralda y Farolillo Dorado */
+.book-card-donde-viven-las-hadas {
+  background: linear-gradient(135deg, #2e1065 0%, #6b21a8 50%, #065f46 100%);
+  border: 2px solid #fde047;
+  box-shadow: 
+    0 10px 24px rgba(107, 33, 168, 0.55), 
+    inset 0 0 15px rgba(253, 224, 71, 0.25), 
+    0 0 20px rgba(192, 132, 252, 0.45);
+}
+.book-card-donde-viven-las-hadas:hover {
+  box-shadow: 
+    0 14px 28px rgba(126, 34, 206, 0.75), 
+    inset 0 0 18px rgba(253, 224, 71, 0.35), 
+    0 0 26px rgba(250, 204, 21, 0.65);
+}
+.book-card-donde-viven-las-hadas .book-cover-container {
+  background: radial-gradient(circle, #4c1d95 0%, #1e1b4b 100%);
+  border: 2px solid rgba(253, 224, 71, 0.4);
+}
+
+/* 26. El reino submarino de las sirenas: Océano Turquesa / Coral Bioluminiscente y Marco Dorado */
+.book-card-sirenas {
+  background: linear-gradient(135deg, #083344 0%, #0e7490 50%, #701a75 100%);
+  border: 2px solid #fde047;
+  box-shadow: 
+    0 10px 24px rgba(14, 116, 144, 0.6), 
+    inset 0 0 15px rgba(56, 189, 248, 0.25), 
+    0 0 20px rgba(236, 72, 153, 0.45);
+}
+.book-card-sirenas:hover {
+  box-shadow: 
+    0 14px 28px rgba(6, 182, 212, 0.75), 
+    inset 0 0 18px rgba(253, 224, 71, 0.35), 
+    0 0 26px rgba(56, 189, 248, 0.65);
+}
+.book-card-sirenas .book-cover-container {
+  background: radial-gradient(circle, #155e75 0%, #082f49 100%);
+  border: 2px solid rgba(56, 189, 248, 0.45);
 }
 
 
