@@ -25,6 +25,13 @@ const CONFIG = {
     description: "Un reino bajo las olas. En el fondo del mar, las sirenas cultivan jardines de coral, exploran barcos hundidos y bailan en palacio. ¡Dale vida a su mundo con tus colores en 50 láminas mágicas de trazos gruesos y limpios (estilo Bold and Easy)!",
     coverImage: "sirenas_cover_es.jpg",
     asin: "B0HVW256RK"
+    },
+    en: {
+    title: "The Underwater Kingdom of Mermaids",
+    subtitle: "Coloring Book · 50 Magical Scenes",
+    description: "A kingdom beneath the waves. Deep beneath the waves, mermaids tend coral gardens, explore sunken ships, and dance at the palace. Bring their world to life with 50 magical scenes featuring bold, clean lines (Bold and Easy style)!",
+    coverImage: "sirenas_cover_en.jpg",
+    asin: "B0HW66R2LM"
     }
     }
     },
